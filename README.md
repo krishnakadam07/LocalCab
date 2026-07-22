@@ -33,4 +33,4 @@ LocalCab is engineered to provide a transparent, efficient, and reliable transpo
 * **Frontend:** React 18, TailwindCSS, Vite
 * **Architecture:** RESTful API with distinct role-based access control (RBAC)
 ---
-*Developed by Krishna Kadam*
+*Developed by Krishna Kadam and team*
